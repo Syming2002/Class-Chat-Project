@@ -6,7 +6,8 @@ import {
   MdOutlineDomainVerification,
 } from "react-icons/md";
 import { FaHandsHelping, FaNodeJs } from "react-icons/fa";
-import { IoLogoJavascript } from "react-icons/io";
+import { IoIosLogIn, IoLogoJavascript } from "react-icons/io";
+import { CiSquarePlus } from "react-icons/ci";
 
 function Navbar() {
   return (
@@ -16,10 +17,11 @@ function Navbar() {
       <Link title="Help" iconType={<FaHandsHelping />} />
       <Link title="JavaScript" iconType={<IoLogoJavascript />} />
       <Link title="Node.js" iconType={<FaNodeJs />} />
-      <Link
-        title="Global Internship Search"
-        iconType={<MdContentPasteSearch />}
-      />
+      <Link title="GIP Search" iconType={<MdContentPasteSearch />} />
+      <div className="register-login-wrapper">
+        <Link title="Register" iconType={<CiSquarePlus />} />
+        <Link title="Login" iconType={<IoIosLogIn />} />
+      </div>
     </aside>
   );
 }
