@@ -19,10 +19,13 @@ const userSchema = new mongoose.Schema({
     unique: true,
   },
   password: {
-    type: Number,
+    type: String,
+    required: true,
   },
   userRoles: {
-    type: Array,
+    type: String,
+    enum: ["admin", "user"],
+    default: "user",
   },
 });
 
